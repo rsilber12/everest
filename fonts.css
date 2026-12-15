@@ -1,0 +1,48 @@
+/*
+  BRAND FONTS
+  --font-display : New Icon Serif (regular, as in Figma) — section titles, "INVESTED IN CARE"
+  --font-brand   : Genera (SemiBold + AltLight) — the "everestcare" wordmark
+  --font-body    : Campeche (Regular / Medium / SemiBold / Bold) — paragraphs, nav, buttons
+
+  NOTE: New Icon and Genera were downloaded under personal-use-only licenses.
+  Buy commercial licenses before this site goes live.
+*/
+
+@font-face {
+  font-family: "EverestDisplay";
+  src: url("fonts/NewIconSerif.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "EverestBrand";
+  src: url("fonts/Genera-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "EverestBrand";
+  src: url("fonts/Genera-AltLight.ttf") format("truetype");
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face { font-family: "EverestBody"; src: url("fonts/Campeche-Regular.otf") format("opentype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "EverestBody"; src: url("fonts/Campeche-Medium.otf") format("opentype"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "EverestBody"; src: url("fonts/Campeche-SemiBold.otf") format("opentype"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "EverestBody"; src: url("fonts/Campeche-Bold.otf") format("opentype"); font-weight: 700; font-display: swap; }
+
+@font-face {
+  font-family: "EverestUI"; /* DM Sans (free, SIL Open Font License, see fonts/DMSans-OFL.txt) */
+  src: url("fonts/DMSans-Variable.ttf") format("truetype");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
+:root {
+  --font-display: "EverestDisplay", "Didot", "Bodoni 72", serif;
+  --font-brand: "EverestBrand", "Futura", sans-serif;
+  --font-body: "EverestBody", "Helvetica Neue", Arial, sans-serif;
+  --font-ui: "EverestUI", "Helvetica Neue", Arial, sans-serif;
+}
